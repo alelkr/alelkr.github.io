@@ -1,0 +1,121 @@
+[
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Level\nCourse\nSemester\nLanguage\n\n\n\n\nBachelor\nDigital Finance\nEvery summer semester\nEnglish\n\n\nMaster\nFinancial Econometrics\nEvery winter semester\nEnglish\n\n\n\n\n\nThe course applies concepts from finance, risk management and financial markets in a practice-oriented way. Students explore the theoretical foundations and train their implementation with real data, using standard software (Excel and VBA), and discuss problems that arise in practice.\n\n\n\nThe lecture applies modern econometric methods to current questions in finance, risk management and commodity markets. We cover the theory behind the models and apply them to real-life datasets, including the caveats of real data, data gathering and data mining. Students use Python for the econometric analysis."
+  },
+  {
+    "objectID": "teaching.html#courses",
+    "href": "teaching.html#courses",
+    "title": "Teaching",
+    "section": "",
+    "text": "Level\nCourse\nSemester\nLanguage\n\n\n\n\nBachelor\nDigital Finance\nEvery summer semester\nEnglish\n\n\nMaster\nFinancial Econometrics\nEvery winter semester\nEnglish\n\n\n\n\n\nThe course applies concepts from finance, risk management and financial markets in a practice-oriented way. Students explore the theoretical foundations and train their implementation with real data, using standard software (Excel and VBA), and discuss problems that arise in practice.\n\n\n\nThe lecture applies modern econometric methods to current questions in finance, risk management and commodity markets. We cover the theory behind the models and apply them to real-life datasets, including the caveats of real data, data gathering and data mining. Students use Python for the econometric analysis."
+  },
+  {
+    "objectID": "teaching.html#seminars-master",
+    "href": "teaching.html#seminars-master",
+    "title": "Teaching",
+    "section": "Seminars (Master)",
+    "text": "Seminars (Master)\nOffered in both the summer and the winter semester.\n\nFinance IV: Applied Equity Research\nStudents apply the principles of value investing to a real company assigned to them. They analyse qualitative and quantitative factors (business model, industry, competitive advantage and its sustainability, financials, management integrity, capital allocation), estimate the company’s fair value, compare it with the current price, and write an equity research report. Assessment is a 20-page report (65%) and a presentation (35%). The seminar is held in German; the report may be written in German or English.\n\n\nFinance V: Research Topics in Finance, Risk & Resource Management\nWe discuss current research topics, including the methods applied, the scope and aim of the research and its impact, and train quantitative analysis on concrete research questions."
+  },
+  {
+    "objectID": "teaching.html#thesis-supervision",
+    "href": "teaching.html#thesis-supervision",
+    "title": "Teaching",
+    "section": "Thesis supervision",
+    "text": "Thesis supervision\nI supervise Bachelor’s and Master’s theses on topics such as:\n\nElectricity market modelling\nForecasting\nInsider trading in electricity markets\nEmpirical studies and literature-based theses\n\nPlease get in touch by email with a short description of your idea."
+  },
+  {
+    "objectID": "personal.html",
+    "href": "personal.html",
+    "title": "Personal",
+    "section": "",
+    "text": "Beyond research: conferences, colleagues, sport and my home city, Cologne.\n\n\n\n\nAt a conference in Naples\n\n\n\n\n\nSummer party of the Chair of Finance, TU Dortmund\n\n\n\n\n\nChristmas party 2026\n\n\n\n\n\nCampus Run 2026\n\n\n\n\n\nHYROX Cologne 2026\n\n\n\n\n\nSunset in Cologne"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "Download CV (PDF)"
+  },
+  {
+    "objectID": "cv.html#positions",
+    "href": "cv.html#positions",
+    "title": "CV",
+    "section": "Positions",
+    "text": "Positions\n\nPhD Candidate, Chair of Finance, TU Dortmund University, Apr 2025 – present\n\nResearch on electricity price forecasting, electricity markets and multimodal CEO characterization\nProcess automation at the chair: built an administration application for student assistants and automated the handling of course and thesis registrations, each with its own tailored workflow\n\nWorking Student, Intraday Trading, MVV Trading GmbH, Mannheim, Mar 2024 – Feb 2025\n\nAnalysed how deviations between forecast and actual day-ahead prices affect ID3 and ID1 prices\nBuilt a Python module and Streamlit dashboard to automate trading strategies, and a Streamlit app to visualise renewable-forecast trends\nBuilt an automated management cockpit (SQL, Python, Tableau) that tracks the intraday desk’s value creation\n\nWorking Student, Actuarial Analyst, Meyerthole Siems Kohlruss Gesellschaft für aktuarielle Beratung mbH, Cologne, Aug 2023 – Mar 2024\n\nValidated and prepared settlement data for the private and commercial property, liability and accident insurance segments\nDeveloped and analysed fill-level and anonymity criteria for building pool data, using Python and SQL\nCreated internal Python packages that automate document creation\n\nWorking Student, Consulting – Lighthouse (Center of Excellence for Data & Analytics), KPMG, Cologne, Jan 2023 – Jun 2023\nIntern, Consulting – Lighthouse (Center of Excellence for Data & Analytics), KPMG, Cologne, Jul 2022 – Dec 2022\n\nWorked on customer and internal projects using KPMG’s low-code platform Sofy\nDesigned database structures with SQL, including automated queries\nSupported internal and external testing and application acceptance before handover to customers\nIndependently built a project-management application\nTook part in internal project-management trainings (project start, project controlling)\nCategorised and answered support tickets and documented requests for SLA compliance\nDocumented and developed an authorisation concept"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "CV",
+    "section": "Education",
+    "text": "Education\n\nM.Sc. Business Mathematics, TU Dortmund University, Oct 2021 – Feb 2025 (grade 1.3)\nFocus: stochastics, optimization, finance, energy trading strategies, trading strategies based on SEC filings\nM.Sc. Business Mathematics, University of Cologne, Mar 2023 – Sep 2024\nFocus: numerics for PDEs, climate modelling, machine learning and neural networks\nB.Sc. Business Mathematics, TU Dortmund University, Oct 2018 – Oct 2021 (grade 1.8)"
+  },
+  {
+    "objectID": "cv.html#voluntary-work",
+    "href": "cv.html#voluntary-work",
+    "title": "CV",
+    "section": "Voluntary work",
+    "text": "Voluntary work\n\nSupervisor, fuks e.V. (student consultancy), 2023 – present: supervision of the annual Mathematics I crash course at KIT (~280 participants)"
+  },
+  {
+    "objectID": "cv.html#skills",
+    "href": "cv.html#skills",
+    "title": "CV",
+    "section": "Skills",
+    "text": "Skills\nPython, SQL, Streamlit, Tableau"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Alexander Krause",
+    "section": "",
+    "text": "I am a PhD candidate at the Chair of Finance at TU Dortmund University (since April 2025), based in Cologne. My research covers electricity price forecasting and electricity market modelling, as well as the link between CEO communication and corporate ESG performance. I hold an M.Sc. in Business Mathematics (Wirtschaftsmathematik) from TU Dortmund University. Before my PhD I worked in intraday trading at MVV Trading and in actuarial and data consulting."
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Alexander Krause",
+    "section": "",
+    "text": "I am a PhD candidate at the Chair of Finance at TU Dortmund University (since April 2025), based in Cologne. My research covers electricity price forecasting and electricity market modelling, as well as the link between CEO communication and corporate ESG performance. I hold an M.Sc. in Business Mathematics (Wirtschaftsmathematik) from TU Dortmund University. Before my PhD I worked in intraday trading at MVV Trading and in actuarial and data consulting."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Alexander Krause",
+    "section": "Research interests",
+    "text": "Research interests\n\nElectricity price forecasting\nOperations research\nElectricity markets\nMultimodal CEO characterization"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Alexander Krause",
+    "section": "Contact",
+    "text": "Contact\nEmail: alexanderelias.krause@udo.edu\nORCID: 0009-0006-9319-2815\nAddress:\nTechnische Universität Dortmund\nFakultät Wirtschaftswissenschaften\nFinance\n44221 Dortmund, Germany"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Beyond Words in Corporate Social Responsibility: A Linguistic and Visual Multimodal Approach to ESG Performance. Alexander E. Krause and Peter N. Posch. Corporate Social Responsibility and Environmental Management, 2026. [DOI]\nShort description: This paper examines how CEOs’ verbal and visual communication in public video appearances is associated with their firms’ ESG performance.\n\n\nAbstract\n\nWhile upper echelons theory suggests that executive personality is associated with corporate sustainability, existing large-scale measurements rely almost exclusively on the linguistic content of corporate communications, thereby largely overlooking nonverbal channels. To address this, we examine how multimodal executive communication—what CEOs say and how they appear—is linked to firm-level environmental, social, and governance (ESG) performance. Utilizing a novel dataset of 16,945 public video appearances from over 2000 U.S. executives, we estimate Big Five personality scores alongside facial emotion features. Applying this to LSEG ESG scores for 408 CEOs, we uncover dimension-specific associations: CEO conscientiousness is positively associated with Social performance and nonverbal behavioral cues (facial emotions) explain incremental variance in ESG performance beyond text-based measures alone. Our findings advance the corporate social responsibility literature by demonstrating that multimodal executive characterization captures latent sustainability-relevant dispositions."
+  },
+  {
+    "objectID": "research.html#publications",
+    "href": "research.html#publications",
+    "title": "Research",
+    "section": "",
+    "text": "Beyond Words in Corporate Social Responsibility: A Linguistic and Visual Multimodal Approach to ESG Performance. Alexander E. Krause and Peter N. Posch. Corporate Social Responsibility and Environmental Management, 2026. [DOI]\nShort description: This paper examines how CEOs’ verbal and visual communication in public video appearances is associated with their firms’ ESG performance.\n\n\nAbstract\n\nWhile upper echelons theory suggests that executive personality is associated with corporate sustainability, existing large-scale measurements rely almost exclusively on the linguistic content of corporate communications, thereby largely overlooking nonverbal channels. To address this, we examine how multimodal executive communication—what CEOs say and how they appear—is linked to firm-level environmental, social, and governance (ESG) performance. Utilizing a novel dataset of 16,945 public video appearances from over 2000 U.S. executives, we estimate Big Five personality scores alongside facial emotion features. Applying this to LSEG ESG scores for 408 CEOs, we uncover dimension-specific associations: CEO conscientiousness is positively associated with Social performance and nonverbal behavioral cues (facial emotions) explain incremental variance in ESG performance beyond text-based measures alone. Our findings advance the corporate social responsibility literature by demonstrating that multimodal executive characterization captures latent sustainability-relevant dispositions."
+  },
+  {
+    "objectID": "research.html#working-papers",
+    "href": "research.html#working-papers",
+    "title": "Research",
+    "section": "Working papers",
+    "text": "Working papers\n\nPricing a Cumulative Performance Guarantee by Chance-Constrained Cell Replacement: Alkaline Water Electrolysis Plants. With Peter N. Posch and Jutta Geldermann. 2026.\nFrom Information to Profit: Forecasting the German ID30 Price and Evaluating Its Trading Value. With Peter N. Posch. 2026."
+  }
+]
