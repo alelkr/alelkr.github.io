@@ -1,0 +1,52 @@
+/* Custom styles – edit freely */
+.profile-photo {
+  border-radius: 50%;
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* CV download button */
+.cv-download {
+  margin: 0.5rem 0 1.5rem;
+}
+a.cv-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.75rem 1.6rem;
+  background: #1f4e79;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(31, 78, 121, 0.3);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+a.cv-button:hover {
+  background: #2a6199;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(31, 78, 121, 0.35);
+}
+a.cv-button i {
+  font-size: 1.25rem;
+}
+
+/* Personal photo gallery: uniform thumbnails, full photo on click */
+.personal-gallery img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 50% 60%;
+  border-radius: 6px;
+}
+.personal-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+}
+.personal-gallery > * { margin: 0; }
+@media (max-width: 700px) {
+  .personal-gallery { grid-template-columns: repeat(2, 1fr); }
+}

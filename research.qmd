@@ -1,0 +1,19 @@
+---
+title: "Research"
+---
+
+## Publications
+
+1. **Beyond Words in Corporate Social Responsibility: A Linguistic and Visual Multimodal Approach to ESG Performance.** Alexander E. Krause and Peter N. Posch. *Corporate Social Responsibility and Environmental Management*, 2026. [[DOI](https://doi.org/10.1002/csr.71173)]
+
+    *Short description:* This paper examines how CEOs' verbal and visual communication in public video appearances is associated with their firms' ESG performance.
+
+    <details><summary>Abstract</summary>
+    While upper echelons theory suggests that executive personality is associated with corporate sustainability, existing large-scale measurements rely almost exclusively on the linguistic content of corporate communications, thereby largely overlooking nonverbal channels. To address this, we examine how multimodal executive communication—what CEOs say and how they appear—is linked to firm-level environmental, social, and governance (ESG) performance. Utilizing a novel dataset of 16,945 public video appearances from over 2000 U.S. executives, we estimate Big Five personality scores alongside facial emotion features. Applying this to LSEG ESG scores for 408 CEOs, we uncover dimension-specific associations: CEO conscientiousness is positively associated with Social performance and nonverbal behavioral cues (facial emotions) explain incremental variance in ESG performance beyond text-based measures alone. Our findings advance the corporate social responsibility literature by demonstrating that multimodal executive characterization captures latent sustainability-relevant dispositions.
+    </details>
+
+## Working papers
+
+1. **Pricing a Cumulative Performance Guarantee by Chance-Constrained Cell Replacement: Alkaline Water Electrolysis Plants.** With Peter N. Posch and Jutta Geldermann. 2026.
+
+2. **From Information to Profit: Forecasting the German ID30 Price and Evaluating Its Trading Value.** With Peter N. Posch. 2026.

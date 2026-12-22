@@ -1,0 +1,20 @@
+---
+title: "Personal"
+lightbox: true
+---
+
+Beyond research: conferences, colleagues, sport and my home city, Cologne.
+
+::: {.personal-gallery}
+![At a conference in Naples](images/personal/web/neapel_conference.jpg)
+
+![Summer party of the Chair of Finance, TU Dortmund](images/personal/web/summerparty_tu_dortmund_financechair.jpg)
+
+![Christmas party 2026](images/personal/web/christmas_party_2026.jpg)
+
+![Campus Run 2026](images/personal/web/campusrun_2026.jpg)
+
+![HYROX Cologne 2026](images/personal/web/cologne_hyorx_2026.jpg)
+
+![Sunset in Cologne](images/personal/web/cologne.jpg)
+:::

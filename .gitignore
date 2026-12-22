@@ -1,0 +1,13 @@
+/.quarto/
+/_site/
+*_files/
+
+**/*.quarto_ipynb
+
+# Personal photos: only the cleaned web copies (no GPS metadata) go into git
+/images/personal/*
+!/images/personal/web/
+
+# Full CV contains date of birth and private email: never commit or publish
+/cv/cv-full.pdf
+/cv/build-full.sh

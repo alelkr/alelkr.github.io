@@ -1,0 +1,42 @@
+---
+title: "Alexander Krause"
+subtitle: "PhD Candidate, Chair of Finance, TU Dortmund University"
+about:
+  template: trestles
+  image: images/profile.jpg
+  image-width: 15em
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/alexander-krause-970453236/
+    - icon: envelope
+      text: Email
+      href: mailto:alexanderelias.krause@udo.edu
+    - icon: github
+      text: GitHub
+      href: https://github.com/alelkr
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0009-0006-9319-2815
+---
+
+## About
+
+I am a PhD candidate at the Chair of Finance at TU Dortmund University (since April 2025), based in Cologne. My research covers electricity price forecasting and electricity market modelling, as well as the link between CEO communication and corporate ESG performance. I hold an M.Sc. in Business Mathematics (Wirtschaftsmathematik) from TU Dortmund University. Before my PhD I worked in intraday trading at MVV Trading and in actuarial and data consulting.
+
+## Research interests
+
+- Electricity price forecasting
+- Operations research
+- Electricity markets
+- Multimodal CEO characterization
+
+## Contact
+
+**Email:** [alexanderelias.krause@udo.edu](mailto:alexanderelias.krause@udo.edu)  
+**ORCID:** [0009-0006-9319-2815](https://orcid.org/0009-0006-9319-2815)  
+**Address:**  
+Technische Universität Dortmund  
+Fakultät Wirtschaftswissenschaften  
+Finance  
+44221 Dortmund, Germany

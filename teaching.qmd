@@ -1,0 +1,41 @@
+---
+title: "Teaching"
+---
+
+## Courses
+
+| Level | Course | Semester | Language |
+|-------|--------|----------|----------|
+| Bachelor | Digital Finance | Every summer semester | English |
+| Master | Financial Econometrics | Every winter semester | English |
+
+### Digital Finance (Bachelor)
+
+The course applies concepts from finance, risk management and financial markets in a practice-oriented way. Students explore the theoretical foundations and train their implementation with real data, using standard software (Excel and VBA), and discuss problems that arise in practice.
+
+### Financial Econometrics (Master)
+
+The lecture applies modern econometric methods to current questions in finance, risk management and commodity markets. We cover the theory behind the models and apply them to real-life datasets, including the caveats of real data, data gathering and data mining. Students use Python for the econometric analysis.
+
+## Seminars (Master)
+
+Offered in both the summer and the winter semester.
+
+### Finance IV: Applied Equity Research
+
+Students apply the principles of value investing to a real company assigned to them. They analyse qualitative and quantitative factors (business model, industry, competitive advantage and its sustainability, financials, management integrity, capital allocation), estimate the company's fair value, compare it with the current price, and write an equity research report. Assessment is a 20-page report (65%) and a presentation (35%). The seminar is held in German; the report may be written in German or English.
+
+### Finance V: Research Topics in Finance, Risk & Resource Management
+
+We discuss current research topics, including the methods applied, the scope and aim of the research and its impact, and train quantitative analysis on concrete research questions.
+
+## Thesis supervision
+
+I supervise Bachelor's and Master's theses on topics such as:
+
+- Electricity market modelling
+- Forecasting
+- Insider trading in electricity markets
+- Empirical studies and literature-based theses
+
+Please get in touch by email with a short description of your idea.

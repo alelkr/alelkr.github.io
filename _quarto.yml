@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Alexander Krause"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: teaching.qmd
+        text: Teaching
+      - href: cv.qmd
+        text: CV
+      - href: personal.qmd
+        text: Personal
+    tools:
+      - icon: github
+        href: https://github.com/alelkr
+      - icon: envelope
+        href: mailto:alexanderelias.krause@udo.edu
+  page-footer: "© 2026 Alexander Krause"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
